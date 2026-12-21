@@ -1,0 +1,11 @@
+# Large vendor binary (exceeds GitHub 100 MB file limit) & local UI state
+CubeMarsTool_V3.2.3.exe
+*.exe
+ui_cfg.ini
+
+# Build & Python artifacts
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
